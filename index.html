@@ -1,97 +1,1262 @@
-<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>সৃষ্টি কম্পিউটার এন্ড ট্রেনিং সেন্টার, মাওনা, গাজীপুর</title><link rel="icon" href="images/logo.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&family=Tiro+Bangla&display=swap" rel="stylesheet">
-<style>
-:root{--n:#073b78;--g:#3f8f2a;--r:#d62328;--p:#f1f6fb;--t:#172333}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{font:17px/1.7 'Hind Siliguri',sans-serif;color:var(--t);background:#fff}
-h1,h2{font-family:'Tiro Bangla',serif;font-weight:400;color:var(--n);line-height:1.3}
-h2{font-size:2rem;margin-bottom:24px}img{max-width:100%;display:block}a{color:var(--n)}
-.w{max-width:1100px;margin:auto;padding:0 18px}section{padding:60px 0}.alt{background:var(--p)}
-header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--n);z-index:5}
-.top{display:flex;align-items:center;gap:10px;padding-top:6px;font-weight:700;color:var(--n)}.top img{height:48px}
-nav{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding-bottom:6px}nav a{text-decoration:none}
-.b{display:inline-block;background:var(--r);color:#fff;border:0;border-radius:6px;padding:10px 22px;font:700 1rem 'Hind Siliguri';text-decoration:none;cursor:pointer}
-.b2{background:var(--n)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;align-items:center}
-h1{font-size:clamp(2.2rem,5.5vw,3.5rem)}.hero img{border-radius:80px 8px}
-.stats{background:var(--n);color:#fff;padding:28px 0}.stats .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));text-align:center;gap:18px}
-.stats b{display:block;font-size:2.6rem;line-height:1.2}
-table{width:100%;border-collapse:collapse;background:#fff}td,th{text-align:left;padding:12px 10px;border-bottom:1px solid #d5e0ec}
-th{background:var(--n);color:#fff}td:nth-child(3){font-weight:700;color:var(--g);white-space:nowrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.grid img{width:100%;height:230px;object-fit:cover;border-radius:8px}
-.person{text-align:center}.person img{width:220px;height:250px;object-fit:cover;object-position:top;margin:0 auto 12px;border-bottom:5px solid var(--g);background:#fff}
-ul{padding-left:20px}iframe{width:100%;border:0}
-dialog{width:min(700px,96vw);height:90vh;border:0;border-radius:10px;padding:10px}dialog::backdrop{background:#0009}dialog iframe{height:calc(100% - 55px)}
-#ok{display:none;position:fixed;bottom:20px;left:20px;right:20px;background:var(--g);color:#fff;padding:14px;border-radius:8px;text-align:center;z-index:9}
-footer{background:var(--n);color:#fff;padding:30px 0;text-align:center}footer a{color:#fff}
 
-body{background:#f6f9fd url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath d='M0 24h14l8 8h26M24 0v10l6 6' fill='none' stroke='%23073b78' stroke-opacity='.06'/%3E%3Ccircle cx='14' cy='24' r='2' fill='%233f8f2a' fill-opacity='.18'/%3E%3C/svg%3E")}
-.alt{background:#e8f1fbdd}h2{text-align:center}h2:after{content:"";display:block;width:70px;height:4px;background:var(--g);margin:8px auto 0}
-.bar{background:var(--n);color:#fff;font-size:.85rem;text-align:center;padding:3px}.bar a{color:#fff;margin:0 8px}
-.hero{background:linear-gradient(120deg,#052a57,#0a56a8);color:#fff;padding:70px 0 0;position:relative;overflow:hidden}.hero h1{color:#fff}
-.hero .two{padding-bottom:40px;animation:up 1s both}.hero img{border:6px solid #ffffff40;aspect-ratio:5/4;object-fit:cover;width:100%;transition:opacity .6s}
-.wave{display:block;width:200%;height:90px;margin-bottom:-1px;animation:wave 9s linear infinite}
-@keyframes wave{to{transform:translateX(-50%)}}@keyframes up{from{opacity:0;transform:translateY(40px)}}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
-.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px #073b7820;display:flex;flex-direction:column;transition:.3s}.card:hover{transform:translateY(-8px)}
-.pic{height:180px;display:grid;place-items:center;position:relative;color:#fff}.pic svg{width:90px;fill:none;stroke:currentColor;stroke-width:1.5}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card div.in{padding:18px;flex:1}.card h3{line-height:1.4;min-height:2.8em}.price{font-size:1.6rem;font-weight:700;color:var(--g)}
-.rv{opacity:0;transform:translateY(35px);transition:.8s}.rv.on{opacity:1;transform:none}.card.on:hover{transform:translateY(-8px)}
-.av{width:220px;height:250px;margin:0 auto 12px;display:grid;place-items:center;background:var(--n);color:#fff;font-size:4rem;border-bottom:5px solid var(--g)}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
-<div class="bar"><a href="tel:01305225525">📞 01305-225525</a><a href="mailto:sristycomputer.tc@gmail.com">✉ sristycomputer.tc@gmail.com</a></div><header><div class="w"><div class="top"><img src="images/logo.jpg" alt="লোগো">সৃষ্টি কম্পিউটার এন্ড ট্রেনিং সেন্টার</div>
-<nav><a href="#home">হোম</a><a href="#courses">কোর্স ও ফি</a><a href="#news">নোটিশ</a><a href="#about">আমাদের সম্পর্কে</a><a href="#people">পরিচিতি</a><a href="#gallery">গ্যালারি</a><a href="https://samialhasansimanto.github.io/SCTC_STUDENT_RESULT/" target="_blank">রেজাল্ট</a><a href="#contact">যোগাযোগ</a></nav></div></header>
-<section id="home" class="hero"><div class="w two"><div><h1>দক্ষতা অর্জনে প্রযুক্তির অগ্রযাত্রায় কম্পিউটার শিখুন</h1><p style="margin:16px 0 22px">মাওনা চৌরাস্তায় হাতে-কলমে কম্পিউটার প্রশিক্ষণ। কারিগরি শিক্ষা বোর্ডের (BTEB) পরীক্ষায় অংশগ্রহণের সুযোগ।</p>
-<button class="b" data-a>ভর্তি আবেদন করুন</button> <a class="b b2" href="https://samialhasansimanto.github.io/SCTC_STUDENT_RESULT/" target="_blank">রেজাল্ট দেখুন</a></div><img src="images/hero.jpg" alt="কম্পিউটার ল্যাবে ক্লাস"></div><svg class="wave" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#f6f9fd" d="M0 45Q360 0 720 45T1440 45T2160 45T2880 45V90H0Z"/></svg></section>
-<div class="stats"><div class="w">
-<div><b data-k="total">73</b>মোট শিক্ষার্থী</div><div><b data-k="completed">59</b>কোর্স সম্পন্ন</div><div><b data-k="certificate">32</b>সার্টিফিকেট প্রদান</div><div><b data-k="bteb">13</b>BTEB পরীক্ষার্থী</div><div><b data-k="job">13</b>মার্কেটপ্লেসে কাজ করছেন</div></div></div>
-<section id="courses"><div class="w"><h2>কোর্স ও ফি</h2><div class="cards" id="ct"></div>
-<p>* শর্ত প্রযোজ্য। ** এই ফি-তে সার্টিফিকেট অন্তর্ভুক্ত নয়। বিস্তারিত জানতে অফিসে যোগাযোগ করুন।</p></div></section>
-<section id="news" class="alt"><div class="w"><h2>নোটিশ ও ভর্তি</h2><ul id="nl"><li>ভর্তি চলছে। পছন্দের কোর্সে আবেদন করুন।</li></ul></div></section>
-<section id="about"><div class="w two"><div><h2>আমাদের সম্পর্কে</h2><p>সৃষ্টি কম্পিউটার এন্ড ট্রেনিং সেন্টার গাজীপুরের শ্রীপুরে মাওনা চৌরাস্তার একটি প্রশিক্ষণ ও আইটি সেবা প্রতিষ্ঠান। আমাদের লক্ষ্য শিক্ষার্থীদের বাস্তব কাজের উপযোগী করে গড়ে তোলা। Learn Today, Lead Tomorrow.</p></div>
-<div><h2>আমাদের সেবা</h2><ul><li>কম্পিউটার প্রশিক্ষণ</li><li>কম্পিউটার ও ল্যাপটপ সেলস এন্ড সার্ভিস</li><li>আইটি এক্সেসরিজ বিক্রয়</li><li>সিসিটিভি ক্যামেরা সেলস এন্ড সার্ভিস</li><li>কম্পিউটার কম্পোজ ও অফিস সহায়তা</li><li>সকল অনলাইন আবেদন</li><li>ভূমি সংক্রান্ত সেবা</li><li>বিদেশে উচ্চশিক্ষার আবেদন ও পরামর্শ</li><li>এয়ার টিকেট বুকিং</li></ul></div></div></section>
-<section id="people" class="alt"><div class="w"><h2>পরিচিতি</h2><div class="two" style="align-items:start">
-<div class="person"><img src="images/founder.jpg" alt="রুহুল আমিন সুজন"><h3>রুহুল আমিন সুজন</h3><b>ফাউন্ডার</b><p>কথাসাহিত্যিক, সাংবাদিক, শিক্ষানুরাগী ও সমাজসেবক। সৃষ্টি মডেল স্কুলের ফাউন্ডার ও ম্যানেজিং ডিরেক্টর এবং সৃষ্টি শিক্ষা পরিবারের ফাউন্ডার।</p><p><a href="tel:01721938445">01721-938445</a><br><a href="mailto:rasojun18@gmail.com">rasojun18@gmail.com</a></p></div>
-<div class="person"><img src="images/ceo.jpg" alt="ইঞ্জি. সামি আল হাসান সীমান্ত"><h3>ইঞ্জি. সামি আল হাসান সীমান্ত</h3><b>সিইও</b><p>সৃষ্টি কম্পিউটার এন্ড ট্রেনিং সেন্টারের পরিচালনার দায়িত্বে আছেন।</p><p><a href="tel:01608425820">01608-425820</a><br><a href="mailto:simantomorul@gmail.com">simantomorul@gmail.com</a></p></div></div>
-<h2 style="margin-top:40px">প্রশিক্ষক</h2><div class="person"><img src="images/trainer.jpeg" alt="ওমর মৃধা" onerror="this.outerHTML='<div class=&quot;av&quot;>OM</div>'"><h3>ওমর মৃধা (Omor Mridha)</h3><b>প্রশিক্ষক</b><p><a href="tel:01996596691">01996-596691</a><br><a href="mailto:mridhaomor3@gmail.com">mridhaomor3@gmail.com</a></p></div></div></section>
-<section id="gallery"><div class="w"><h2>গ্যালারি ও ব্যানার</h2><video id="vd" src="images/video.mp4" autoplay muted loop playsinline controls preload="metadata" style="width:100%;max-height:75vh;background:#000;border-radius:12px;margin-bottom:16px"></video><img src="images/banner.jpg" alt="সেন্টারের ব্যানার" style="margin-bottom:16px"><div class="grid"><img src="images/lab1.jpg" alt="ক্লাস"><img src="images/lab2.jpg" alt="ক্লাস"><img src="images/lab3.jpg" alt="টাইপিং অনুশীলন"><img src="images/lab4.jpg" alt="ল্যাব"><img src="images/lab5.jpg" alt="ক্লাস"><img src="images/lab6.jpg" alt="ক্লাস"><img src="images/lab7.jpg" alt="ক্লাস"></div><div class="two" style="margin-top:16px"><img src="images/services.jpg" alt="সেবাসমূহ"><img src="images/card.jpg" alt="যোগাযোগ কার্ড"></div></div></section>
-<section id="contact" class="alt"><div class="w two"><div><h2>যোগাযোগ</h2><p>হাজী মালেক মাস্টার কমপ্লেক্স (২য় তলা), মাওনা চৌরাস্তা, শ্রীপুর, গাজীপুর ১৭৪০</p><p><a href="tel:01305225525">01305-225525</a>, <a href="tel:01721938445">01721-938445</a><br><a href="https://wa.me/8801305225525">WhatsApp</a><br><a href="mailto:sristycomputer.tc@gmail.com">sristycomputer.tc@gmail.com</a></p><p id="fb"></p><a class="b b2" href="https://maps.app.goo.gl/yfRCzTfkFVX3KhzB7" target="_blank">গুগল ম্যাপে দেখুন</a></div>
-<iframe height="340" loading="lazy" title="ম্যাপ" src="https://maps.google.com/maps?q=24.2204898,90.4112594&z=17&output=embed"></iframe></div></section>
-<footer>© সৃষ্টি কম্পিউটার এন্ড ট্রেনিং সেন্টার</footer>
-<dialog id="d"><button class="b b2" onclick="d.close()">বন্ধ করুন</button> <span id="cn"></span><iframe id="f" title="ভর্তি ফরম"></iframe></dialog><div id="ok">আপনার আবেদন জমা হয়েছে। ধন্যবাদ।</div>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#edf3fa">
+<meta name="description" content="Sristy Computer & Training Centre - Learn Today, Lead Tomorrow. Computer Training, Office Application, Graphics Design, Digital Marketing and IT Services.">
+<title>Sristy Computer & Training Centre | Learn Today, Lead Tomorrow</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root{
+  --blue:#829bbd;
+  --blue-dark:#536f96;
+  --blue-light:#edf3fa;
+  --blue-pale:#f6f9fd;
+  --green:#35a879;
+  --green-dark:#21865d;
+  --green-light:#e8f7ef;
+  --white:#fff;
+  --ink:#28394e;
+  --muted:#718096;
+  --line:#e7edf4;
+  --shadow:0 15px 45px rgba(69,94,130,.10);
+  --shadow-hover:0 22px 55px rgba(69,94,130,.16);
+  --max:1200px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:'Hind Siliguri',sans-serif;color:var(--ink);line-height:1.7;background:#fff;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+.section{padding:90px 0}
+.section-soft{background:var(--blue-pale)}
+.section-green{background:#f0faf5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:50px;color:var(--green-dark);background:var(--green-light);font-size:14px;font-weight:700;margin-bottom:15px}
+.section-heading{max-width:730px;margin:0 auto 45px;text-align:center}
+.section-heading h2{color:var(--blue-dark);font-size:clamp(29px,4vw,43px);line-height:1.3;margin-bottom:12px}
+.section-heading p{color:var(--muted);font-size:16px}
+.section-heading .line{width:60px;height:4px;background:var(--green);border-radius:20px;margin:18px auto 0}
+.text-green{color:var(--green)}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;border-radius:12px;padding:13px 23px;font-weight:700;transition:.25s}
+.btn-primary{background:var(--green);color:white;box-shadow:0 8px 22px rgba(54,168,121,.2)}
+.btn-primary:hover{background:var(--green-dark);transform:translateY(-3px)}
+.btn-blue{background:var(--blue-dark);color:white}
+.btn-blue:hover{background:#405d83;transform:translateY(-3px)}
+.btn-outline{border:1px solid #cbd8e8;color:var(--blue-dark);background:white}
+.btn-outline:hover{border-color:var(--green);color:var(--green-dark);transform:translateY(-3px)}
+
+/* Top bar */
+.topbar{background:#f4f8fc;border-bottom:1px solid var(--line);font-size:13px}
+.topbar-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;min-height:39px}
+.topbar-left,.topbar-right{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.topbar a{color:#63758d}
+.topbar a:hover{color:var(--green-dark)}
+.topbar i{color:var(--green);margin-right:5px}
+
+/* Navigation */
+.header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-bottom:1px solid rgba(225,233,243,.8)}
+.nav-wrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;min-width:230px}
+.brand img{width:58px;height:58px;object-fit:contain;border-radius:12px}
+.brand-copy strong{display:block;color:var(--blue-dark);font-size:18px;line-height:1.2}
+.brand-copy small{display:block;color:var(--green-dark);font:600 10px Inter,sans-serif;letter-spacing:1.4px;margin-top:4px}
+.nav-menu{display:flex;align-items:center;gap:20px;list-style:none}
+.nav-menu a{font-size:14px;font-weight:600;color:#52647c;transition:.2s}
+.nav-menu a:hover{color:var(--green-dark)}
+.nav-actions .btn{padding:10px 16px;font-size:13px}
+.menu-toggle{display:none;background:var(--blue-light);color:var(--blue-dark);border:0;width:43px;height:43px;border-radius:12px;cursor:pointer;font-size:19px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:75px 0 82px;background:radial-gradient(circle at 8% 10%,rgba(111,151,201,.13),transparent 30%),radial-gradient(circle at 90% 80%,rgba(54,168,121,.10),transparent 28%),linear-gradient(125deg,#f6f9fd 0%,#edf4fb 55%,#f4faf7 100%)}
+.hero:before{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(96,125,165,.13);border-radius:50%;right:-190px;top:-180px}
+.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:55px;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;color:var(--green-dark);background:white;border:1px solid #dcefe5;padding:9px 16px;border-radius:50px;font-size:14px;font-weight:700;box-shadow:0 5px 18px rgba(50,120,90,.06);margin-bottom:22px}
+.hero-badge span{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px #e5f6ed}
+.hero h1{font-size:clamp(38px,5.1vw,62px);color:var(--blue-dark);line-height:1.22;margin-bottom:20px;font-weight:700}
+.hero h1 .highlight{color:var(--green)}
+.hero-description{color:#6c7d92;font-size:18px;max-width:570px;margin-bottom:28px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:34px}
+.hero-points{display:flex;gap:20px;flex-wrap:wrap;color:#60738b;font-size:14px;font-weight:600}
+.hero-points i{color:var(--green);margin-right:6px}
+.hero-visual{min-height:490px;position:relative;display:flex;align-items:center;justify-content:center}
+.hero-main-image{width:88%;height:430px;object-fit:cover;border-radius:35px;box-shadow:0 25px 65px rgba(57,81,115,.20);border:9px solid white;position:relative;z-index:1;transition:opacity .3s}
+.hero-image-back{position:absolute;width:75%;height:380px;border-radius:35px;background:#d8e5f2;transform:rotate(7deg);right:0;top:48px}
+.hero-floating{position:absolute;z-index:2;background:white;padding:15px 18px;border-radius:17px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px}
+.hero-floating.one{left:-4px;top:75px}
+.hero-floating.two{right:-3px;bottom:48px}
+.float-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:var(--green-light);color:var(--green-dark);font-size:19px}
+.hero-floating strong{display:block;color:var(--blue-dark);font-size:17px;line-height:1.2}
+.hero-floating small{color:var(--muted);font-size:12px}
+
+/* Stats */
+.stats-strip{position:relative;z-index:3;margin-top:-28px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);background:white;border-radius:22px;box-shadow:var(--shadow);padding:24px 15px;border:1px solid #edf1f6}
+.stat-item{text-align:center;padding:8px 15px;border-right:1px solid var(--line)}
+.stat-item:last-child{border:0}
+.stat-item strong{display:block;color:var(--blue-dark);font:800 32px Inter,sans-serif}
+.stat-item span{color:var(--muted);font-size:14px}
+
+/* About */
+.intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:60px}
+.intro-photo{position:relative;padding:0 20px 20px 0}
+.intro-photo img{width:100%;height:420px;object-fit:cover;border-radius:25px;box-shadow:var(--shadow);position:relative;z-index:1}
+.intro-photo:before{content:"";position:absolute;right:0;bottom:0;width:75%;height:75%;background:var(--green-light);border-radius:25px}
+.intro-content h2{color:var(--blue-dark);font-size:clamp(29px,3.5vw,42px);line-height:1.3;margin:12px 0 17px}
+.intro-content p{color:var(--muted);font-size:16px;margin-bottom:15px}
+.check-list{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:24px 0 28px;list-style:none}
+.check-list li{color:#53667e;font-weight:600;font-size:15px}
+.check-list i{color:var(--green);margin-right:8px}
+
+/* Feature band */
+.feature-band{background:linear-gradient(110deg,#eaf1fa,#f1f8f5);padding:60px 0}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature-item{display:flex;gap:14px;align-items:center;padding:17px;background:rgba(255,255,255,.8);border:1px solid white;border-radius:17px}
+.feature-icon{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center;border-radius:14px;color:var(--green-dark);background:var(--green-light);font-size:20px}
+.feature-item strong{display:block;color:var(--blue-dark);font-size:16px}
+.feature-item small{color:var(--muted);font-size:12px}
+
+/* Courses */
+.course-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:28px;flex-wrap:wrap}
+.course-toolbar p{color:var(--muted)}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.course-card{background:white;border:1px solid #e9eef4;border-radius:20px;overflow:hidden;transition:.3s;box-shadow:0 8px 25px rgba(60,85,120,.045)}
+.course-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover);border-color:#d6e7dc}
+.course-image{height:205px;position:relative;overflow:hidden;background:linear-gradient(135deg,#e8f0fa,#e6f6ed)}
+.course-image img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.course-card:hover .course-image img{transform:scale(1.06)}
+.course-image .course-fallback{position:absolute;inset:0;display:grid;place-items:center;color:var(--blue);font-size:45px}
+.course-tag{position:absolute;top:13px;left:13px;background:white;color:var(--green-dark);padding:5px 12px;border-radius:50px;font-size:12px;font-weight:700}
+.course-body{padding:21px}
+.course-body h3{color:var(--blue-dark);font-size:20px;line-height:1.45;min-height:58px;margin-bottom:15px}
+.course-meta{display:flex;justify-content:space-between;gap:8px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-size:13px}
+.course-meta i{color:var(--green);margin-right:5px}
+.course-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:17px}
+.course-price{color:var(--green-dark);font:800 19px Inter,sans-serif}
+.course-bottom button{background:var(--blue-light);color:var(--blue-dark);border:0;border-radius:10px;padding:9px 13px;cursor:pointer;font-weight:700;font-size:13px}
+.course-bottom button:hover{background:var(--green);color:white}
+.course-note{background:#f3f8fc;color:#718096;padding:14px 18px;border-radius:12px;margin-top:25px;font-size:13px}
+
+/* Why */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.why-image{position:relative}
+.why-image img{width:100%;height:470px;object-fit:cover;border-radius:25px;box-shadow:var(--shadow)}
+.why-image-label{position:absolute;bottom:25px;left:-15px;background:white;border-radius:15px;padding:16px 20px;box-shadow:var(--shadow)}
+.why-image-label strong{color:var(--green-dark);display:block;font-size:22px}
+.why-image-label span{color:var(--muted);font-size:13px}
+.why-content h2{color:var(--blue-dark);font-size:clamp(30px,3.6vw,42px);line-height:1.3;margin:10px 0 15px}
+.why-content>p{color:var(--muted);margin-bottom:25px}
+.why-list{display:grid;gap:18px}
+.why-row{display:flex;gap:15px;align-items:flex-start}
+.why-row .icon{width:45px;height:45px;flex:0 0 45px;border-radius:14px;background:var(--green-light);color:var(--green-dark);display:grid;place-items:center;font-size:18px}
+.why-row h3{color:var(--blue-dark);font-size:17px;margin-bottom:3px}
+.why-row p{color:var(--muted);font-size:14px}
+
+/* Process */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:process}
+.process-card{background:white;border:1px solid var(--line);border-radius:19px;padding:25px 21px}
+.process-card:before{counter-increment:process;content:"0" counter(process);font:800 25px Inter,sans-serif;color:#d8e4f1;display:block;margin-bottom:16px}
+.process-card i{color:var(--green);font-size:23px;margin-bottom:12px}
+.process-card h3{color:var(--blue-dark);font-size:19px;margin-bottom:7px}
+.process-card p{color:var(--muted);font-size:14px}
+
+/* Achievement */
+.achievement{background:linear-gradient(115deg,#6d88aa,#8ca6c4);color:white;overflow:hidden}
+.achievement .section-heading h2,.achievement .section-heading p{color:white}
+.achievement .eyebrow{background:rgba(255,255,255,.17);color:white}
+.achievement-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.achievement-box{text-align:center;padding:25px 12px;border-right:1px solid rgba(255,255,255,.2)}
+.achievement-box:last-child{border:0}
+.achievement-box i{font-size:25px;color:#d7f3e4;margin-bottom:12px}
+.achievement-box strong{display:block;font:800 34px Inter,sans-serif}
+.achievement-box span{font-size:14px;color:#edf4fb}
+
+/* Services */
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service-card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px 20px;transition:.25s}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d8eade}
+.service-card .service-icon{width:52px;height:52px;display:grid;place-items:center;background:var(--blue-light);color:var(--blue);border-radius:15px;font-size:22px;margin-bottom:17px}
+.service-card h3{color:var(--blue-dark);font-size:18px;margin-bottom:7px}
+.service-card p{color:var(--muted);font-size:13px}
+
+/* Management board */
+.management-section{background:linear-gradient(180deg,#f7faff,#fff)}
+.management-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;max-width:930px;margin:auto}
+.management-card{background:white;border:1px solid #e5edf5;border-radius:25px;overflow:hidden;box-shadow:var(--shadow);transition:.3s}
+.management-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-hover)}
+.management-photo{height:390px;background:var(--blue-light);overflow:hidden;position:relative}
+.management-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:.5s}
+.management-card:hover .management-photo img{transform:scale(1.035)}
+.management-info{text-align:center;padding:25px 25px 28px}
+.management-info .role{display:inline-block;background:var(--green-light);color:var(--green-dark);padding:6px 16px;border-radius:30px;font-size:13px;font-weight:700;margin-bottom:12px}
+.management-info h3{font-size:25px;color:var(--blue-dark);margin-bottom:7px}
+.management-info p{color:var(--muted);font-size:14px;min-height:48px;max-width:370px;margin:0 auto 18px}
+.management-contact{display:flex;justify-content:center;gap:10px}
+.management-contact a{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--blue-light);color:var(--blue-dark);padding:9px 17px;border-radius:10px;font-size:13px;font-weight:700;transition:.2s}
+.management-contact a:hover{background:var(--green);color:white}
+
+/* Trainer separate */
+.trainer-area{margin:65px auto 0;max-width:850px}
+.trainer-heading{text-align:center;margin-bottom:25px}
+.trainer-heading .eyebrow{margin-bottom:9px}
+.trainer-heading h3{color:var(--blue-dark);font-size:30px}
+.trainer-card{max-width:650px;margin:auto;display:grid;grid-template-columns:220px 1fr;background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);transition:.3s}
+.trainer-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.trainer-photo{height:235px;background:var(--blue-light)}
+.trainer-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.trainer-info{padding:25px;display:flex;flex-direction:column;justify-content:center}
+.trainer-info .role{color:var(--green-dark);font-size:13px;font-weight:700}
+.trainer-info h4{font-size:24px;color:var(--blue-dark);margin:5px 0}
+.trainer-info p{font-size:14px;color:var(--muted);margin-bottom:15px}
+.trainer-contact{display:flex;gap:10px;flex-wrap:wrap}
+.trainer-contact a{color:var(--green-dark);font-size:14px;font-weight:600}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:205px 205px;gap:15px}
+.gallery-item{overflow:hidden;border-radius:18px;position:relative;background:var(--blue-light)}
+.gallery-item:first-child{grid-row:span 2}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gallery-item:hover img{transform:scale(1.07)}
+.gallery-item:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(26,43,65,.55))}
+.gallery-item span{position:absolute;bottom:13px;left:17px;z-index:1;color:white;font-weight:600}
+.video-panel{margin-top:35px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center;background:white;border:1px solid var(--line);padding:25px;border-radius:22px}
+.video-panel h3{color:var(--blue-dark);font-size:25px;margin-bottom:10px}
+.video-panel p{color:var(--muted);margin-bottom:18px}
+.video-panel video{width:100%;max-height:350px;background:#111;border-radius:15px}
+
+/* Notice */
+.notice-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:30px}
+.notice-intro{background:linear-gradient(145deg,#6d88aa,#8ca6c4);color:white;padding:35px;border-radius:22px;display:flex;flex-direction:column;justify-content:center}
+.notice-intro i{font-size:34px;margin-bottom:17px;color:#d7f3e4}
+.notice-intro h3{font-size:27px;line-height:1.3;margin-bottom:10px}
+.notice-intro p{color:#edf4fb;font-size:14px}
+.notice-list{display:grid;gap:13px}
+.notice-item{display:flex;gap:17px;align-items:center;background:white;padding:17px;border:1px solid var(--line);border-radius:15px}
+.notice-date{flex:0 0 58px;height:58px;display:grid;place-items:center;background:var(--green-light);color:var(--green-dark);border-radius:13px;font-size:12px;font-weight:700;text-align:center;line-height:1.2}
+.notice-item h4{color:var(--blue-dark);font-size:16px}
+.notice-item p{color:var(--muted);font-size:13px}
+
+/* FAQ */
+.faq-wrap{max-width:850px;margin:auto;display:grid;gap:12px}
+.faq-item{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.faq-question{width:100%;background:none;border:0;text-align:left;padding:19px 21px;display:flex;justify-content:space-between;align-items:center;gap:15px;cursor:pointer;color:var(--blue-dark);font-weight:700;font-size:17px}
+.faq-question i{color:var(--green);transition:.2s}
+.faq-answer{display:none;padding:0 21px 20px;color:var(--muted);font-size:15px}
+.faq-item.open .faq-answer{display:block}
+.faq-item.open .faq-question i{transform:rotate(45deg)}
+
+/* CTA */
+.cta-section{padding:75px 0;background:linear-gradient(110deg,#eaf2fa,#eff9f3)}
+.cta-box{background:white;border:1px solid #e5edf4;box-shadow:var(--shadow);border-radius:26px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.cta-box h2{color:var(--blue-dark);font-size:clamp(27px,3.5vw,39px);line-height:1.3;margin-bottom:8px}
+.cta-box p{color:var(--muted)}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px}
+.contact-info{background:var(--blue-pale);border-radius:22px;padding:30px}
+.contact-info h3{color:var(--blue-dark);font-size:25px;margin-bottom:20px}
+.contact-row{display:flex;gap:14px;margin-bottom:20px;align-items:flex-start}
+.contact-row .icon{width:43px;height:43px;flex:0 0 43px;border-radius:13px;display:grid;place-items:center;color:var(--green-dark);background:white}
+.contact-row strong{color:var(--blue-dark);display:block;font-size:15px}
+.contact-row span,.contact-row a{color:var(--muted);font-size:14px}
+.contact-row a:hover{color:var(--green-dark)}
+.map-frame{min-height:430px;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.map-frame iframe{width:100%;height:100%;min-height:430px;border:0}
+
+/* Footer */
+.footer{background:#617d9f;color:#eaf1f8;padding:65px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.35fr .8fr 1fr 1fr;gap:35px;padding-bottom:45px}
+.footer-brand{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+.footer-brand img{width:55px;height:55px;object-fit:contain;background:white;border-radius:10px;padding:4px}
+.footer-brand strong{font-size:18px;line-height:1.2}
+.footer p{color:#edf3fa;font-size:14px}
+.footer h4{color:white;font-size:18px;margin-bottom:18px}
+.footer-links{display:grid;gap:10px;list-style:none}
+.footer-links a{color:#edf3fa;font-size:14px;transition:.2s}
+.footer-links a:hover{color:#a9ebc8;padding-left:4px}
+.footer-social{display:flex;gap:9px;margin-top:18px}
+.footer-social a{width:38px;height:38px;display:grid;place-items:center;background:rgba(255,255,255,.13);color:white;border-radius:50%}
+.footer-social a:hover{background:var(--green)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding:18px 0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#e1eaf4;font-size:13px}
+
+/* Modal and floating buttons */
+.modal{position:fixed;inset:0;z-index:2000;background:rgba(26,42,62,.68);display:none;align-items:center;justify-content:center;padding:18px}
+.modal.show{display:flex}
+.modal-box{width:min(720px,100%);height:min(790px,92vh);background:white;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 25px 80px rgba(0,0,0,.25)}
+.modal-head{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;background:var(--blue-pale);border-bottom:1px solid var(--line)}
+.modal-head h3{color:var(--blue-dark);font-size:19px}
+.modal-close{width:36px;height:36px;border:0;border-radius:50%;background:white;color:var(--blue-dark);cursor:pointer;font-size:18px}
+.modal-box iframe{flex:1;width:100%;border:0}
+.modal-note{padding:10px 16px;text-align:center;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+.floating-contact{position:fixed;right:20px;bottom:22px;z-index:900;display:grid;gap:10px}
+.floating-contact a{width:50px;height:50px;display:grid;place-items:center;color:white;border-radius:50%;font-size:21px;box-shadow:0 7px 20px rgba(0,0,0,.17)}
+.floating-contact .whatsapp{background:#25d366}
+.floating-contact .call{background:var(--blue-dark)}
+.back-top{position:fixed;left:20px;bottom:22px;z-index:900;width:42px;height:42px;border:0;border-radius:50%;background:white;color:var(--blue-dark);box-shadow:var(--shadow);cursor:pointer;display:none}
+.back-top.show{display:block}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* Responsive */
+@media(max-width:1050px){
+ .nav-menu{gap:12px}.nav-menu a{font-size:13px}.nav-actions .btn{display:none}
+ .feature-grid{grid-template-columns:repeat(2,1fr)}
+ .service-grid{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:800px){
+ .topbar-inner{justify-content:center;padding:7px 0}.topbar-right{display:none}
+ .nav-wrap{min-height:72px}.brand img{width:49px;height:49px}
+ .brand-copy strong{font-size:15px}.menu-toggle{display:block}
+ .nav-menu{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:18px 25px 24px;border-top:1px solid var(--line);box-shadow:0 15px 25px rgba(50,70,100,.10);flex-direction:column;align-items:stretch;gap:0}
+ .nav-menu.open{display:flex}
+ .nav-menu li a{display:block;padding:11px 0;border-bottom:1px solid #f0f3f7;font-size:15px}
+ .hero{padding:55px 0 70px}
+ .hero-grid,.intro-grid,.why-grid,.video-panel,.notice-layout,.contact-grid{grid-template-columns:1fr}
+ .hero-visual{min-height:390px}.hero-main-image{height:350px;width:88%}.hero-image-back{height:310px}
+ .stats-grid{grid-template-columns:repeat(2,1fr)}
+ .stat-item:nth-child(2){border-right:0}.stat-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .course-grid{grid-template-columns:repeat(2,1fr)}
+ .achievement-grid{grid-template-columns:repeat(3,1fr)}
+ .achievement-box:nth-child(3){border:0}
+ .management-grid{gap:18px}
+ .management-photo{height:300px}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px 190px}
+ .gallery-item:first-child{grid-row:span 2}
+ .cta-box{padding:32px}
+}
+@media(max-width:560px){
+ .container{width:min(100% - 28px,var(--max))}
+ .section{padding:68px 0}
+ .section-heading{margin-bottom:32px}
+ .section-heading h2{font-size:29px}
+ .hero{padding-top:42px}.hero h1{font-size:37px}
+ .hero-description{font-size:16px}
+ .hero-visual{min-height:320px}
+ .hero-main-image{height:285px;border-width:6px;border-radius:24px}
+ .hero-image-back{height:255px;border-radius:24px;top:30px}
+ .hero-floating{padding:10px 12px}
+ .hero-floating.one{top:20px}.hero-floating.two{bottom:8px;right:0}
+ .float-icon{width:35px;height:35px}
+ .hero-floating strong{font-size:14px}.hero-floating small{font-size:10px}
+ .hero-points{gap:10px 17px}
+ .stats-grid{padding:13px 7px}
+ .stat-item strong{font-size:25px}.stat-item span{font-size:12px}
+ .intro-photo img{height:300px}
+ .check-list{grid-template-columns:1fr}
+ .course-grid{grid-template-columns:1fr}
+ .course-image{height:210px}
+ .feature-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .feature-item{padding:12px 10px;gap:9px}
+ .feature-icon{width:38px;height:38px;flex-basis:38px;font-size:16px}
+ .feature-item strong{font-size:13px}.feature-item small{font-size:10px}
+ .why-image img{height:310px}
+ .why-image-label{left:0;bottom:15px}
+ .process-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .process-card{padding:18px 15px}
+ .achievement-grid{grid-template-columns:repeat(2,1fr)}
+ .achievement-box{border-right:1px solid rgba(255,255,255,.2);padding:20px 7px}
+ .achievement-box:nth-child(2n){border-right:0}
+ .achievement-box:nth-child(3){border-right:1px solid rgba(255,255,255,.2)}
+ .achievement-box strong{font-size:27px}
+ .service-grid{grid-template-columns:1fr 1fr;gap:11px}
+ .service-card{padding:17px 13px}
+ .service-card h3{font-size:15px}.service-card p{font-size:12px}
+ .management-grid{grid-template-columns:1fr;max-width:420px}
+ .management-photo{height:350px}
+ .management-info h3{font-size:23px}
+ .trainer-area{margin-top:48px}
+ .trainer-heading h3{font-size:26px}
+ .trainer-card{grid-template-columns:1fr;max-width:370px}
+ .trainer-photo{height:260px}
+ .trainer-info{text-align:center;align-items:center}
+ .gallery-grid{grid-template-rows:160px 160px 160px;gap:9px}
+ .gallery-item span{font-size:12px;left:10px;bottom:8px}
+ .video-panel{padding:15px}
+ .notice-intro{padding:25px}
+ .cta-box{display:block;padding:27px 22px}
+ .cta-box .btn{margin-top:20px;width:100%}
+ .contact-info{padding:23px 18px}
+ .map-frame,.map-frame iframe{min-height:320px}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:27px 18px}
+ .footer-grid>div:first-child{grid-column:span 2}
+ .footer{padding-top:48px}
+ .footer-bottom{justify-content:center;text-align:center}
+ .floating-contact{right:12px;bottom:13px}
+ .floating-contact a{width:44px;height:44px;font-size:18px}
+ .back-top{left:12px;bottom:13px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
 <script>
-// ===== এখানে বদলাবেন =====
 const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe6oJ7_2cRhnjnXtusnzqFR-AKn4s6SH1IJOpKgR070Jy0pwQ/viewform?embedded=true";
-const FACEBOOK=""; // Facebook page link
-const SHEET=""; // Google Sheet "Publish to web" CSV link
-// [কোর্স, মেয়াদ, ফি, আলাদা ফর্ম লিংক (ঐচ্ছিক)]
-const C=[["কম্পিউটার অপারেটিং (সপ্তাহে ৩ দিন)","৬ মাস","৳১২,৫০০"],["কম্পিউটার অপারেটিং","৩ মাস","৳৬,৫০০"],
-["অফিস অ্যাপ্লিকেশন (সপ্তাহে ৩ দিন) **","৬ মাস","৳৮,৫০০"],["অফিস অ্যাপ্লিকেশন **","৩ মাস","৳৪,৫০০"],
-["গ্রাফিক্স ডিজাইন ও ফ্রিল্যান্সিং *","৪ মাস","৳২০,৮০০"],["ডিজিটাল মার্কেটিং ও ফ্রিল্যান্সিং *","৪ মাস","৳১৪,৫০০"],["ডাটা এন্ট্রি ও ফ্রিল্যান্সিং *","৩ মাস","৳১২,০০০"],
-["ভিডিও এডিটিং বেসিক","১ মাস","৳১,৫০০"],["হার্ডওয়্যার ও নেটওয়ার্কিং","২ মাস","৳৬,০০০"],["সিসিটিভি ক্যামেরা ইনস্টলেশন ও সেটআপ","১ মাস","৳৩,৫০০"],
-["প্রফেশনাল মিউজিক প্রোডাকশন ও সাউন্ড ইঞ্জিনিয়ারিং (GEO OCTAVE এর সাথে)","৩ মাস","যোগাযোগ করুন"]];
-// =========================
-const M='<rect x="6" y="9" width="36" height="24" rx="2"/><path d="M17 41h14M24 33v8"/>';
-const P=[M,M,'<path d="M12 5h17l8 8v30H12zM18 20h13M18 27h13M18 34h9"/>','<path d="M12 5h17l8 8v30H12zM18 20h13M18 27h13M18 34h9"/>',
-'<path d="M8 40l5-13 22-22 8 8-22 22zM30 10l8 8"/>','<path d="M6 40h36M10 34l10-12 7 6 12-18M31 10h8v8"/>','<rect x="4" y="12" width="40" height="24" rx="3"/><path d="M10 19h2m6 0h2m6 0h2m6 0h2M14 29h20"/>',
-'<rect x="5" y="11" width="38" height="28" rx="3"/><path d="M20 18l12 7-12 7z"/>','<rect x="12" y="12" width="24" height="24"/><path d="M18 4v8m12-8v8M18 36v8m12-8v8M4 18h8m-8 12h8m24-12h8m-8 12h8"/>',
-'<path d="M6 12h34l-4 14H12zM24 26v8H8v8"/><circle cx="30" cy="19" r="3"/>','<path d="M18 36V9l22-5v27"/><circle cx="12" cy="36" r="6"/><circle cx="34" cy="31" r="6"/>'];
-C.forEach((c,i)=>{const d=document.createElement('article');d.className='card rv';
-d.innerHTML=`<div class="pic" style="background:linear-gradient(135deg,hsl(${200+i*14} 70% 28%),hsl(${170+i*14} 60% 42%))"><svg viewBox="0 0 48 48">${P[i]}</svg><img src="images/course${i+1}.jpg" alt="" onerror="this.remove()"></div><div class="in"><h3>${c[0]}</h3><p>মেয়াদ: ${c[1]}</p><p class="price">${c[2]}</p><button class="b">ভর্তি হোন</button></div>`;
-d.querySelector('button').onclick=()=>admit(c);ct.append(d)});
-let loads=0;
-function admit(c){loads=0;cn.textContent=c?c[0]:'';f.src=(c&&c[3])||FORM;d.showModal()}
-document.querySelector('[data-a]').onclick=()=>admit();
-f.onload=()=>{if(d.open&&++loads===2)setTimeout(()=>{d.close();location.hash='home';ok.style.display='block';setTimeout(()=>ok.style.display='none',5000)},1500)};
-d.onclose=()=>f.src='about:blank';
-if(FACEBOOK){const a=document.createElement('a');a.href=FACEBOOK;a.textContent='আমাদের Facebook পেজ';fb.append(a)}
-// Sheet: key,value  (total, completed, certificate, bteb, job, news)
-function live(){if(SHEET)fetch(SHEET+'&t='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const n=[];t.split(/\r?\n/).forEach(l=>{const i=l.indexOf(','),k=l.slice(0,i),v=l.slice(i+1).replace(/^"|"$/g,'').replace(/""/g,'"');const e=document.querySelector(`[data-k="${k}"]`);if(e&&v){e.textContent=v;e.dataset.v=v}if(k==='news'&&v)n.push(v)});if(n.length)nl.replaceChildren(...n.map(x=>Object.assign(document.createElement('li'),{textContent:x})))}).catch(()=>{})}
-const io=new IntersectionObserver(a=>a.forEach(x=>{if(!x.isIntersecting)return;const e=x.target;io.unobserve(e);
-if(e.dataset.k){const t0=performance.now(),n=+e.textContent;(function step(t){const p=Math.min((t-t0)/1500,1);e.textContent=e.dataset.v||Math.round(n*Math.max(p,0));if(p<1)requestAnimationFrame(step)})(t0)}else e.classList.add('on')}),{threshold:.15});
-document.querySelectorAll('section:not(.hero) h2,.person,.grid img,.card,[data-k]').forEach(e=>{if(!e.dataset.k)e.classList.add('rv');io.observe(e)});
-const H=['hero','lab1','lab2','lab4'];let h=0;const hi=document.querySelector('.hero img');setInterval(()=>{hi.style.opacity=0;setTimeout(()=>{hi.src=`images/${H[++h%H.length]}.jpg`;hi.style.opacity=1},600)},4500);
-live();setInterval(live,60000);
-</script></body></html>
+const FACEBOOK="";
+const SHEET="";
+const RESULT_URL="https://samialhasansimanto.github.io/SCTC_STUDENT_RESULT/";
+</script>
+
+<!-- TOP BAR -->
+<div class="topbar">
+ <div class="container topbar-inner">
+  <div class="topbar-left">
+   <a href="tel:01305225525"><i class="fa-solid fa-phone"></i> 01305-225525</a>
+   <a href="mailto:sristycomputer.tc@gmail.com"><i class="fa-solid fa-envelope"></i> sristycomputer.tc@gmail.com</a>
+  </div>
+  <div class="topbar-right">
+   <span><i class="fa-solid fa-location-dot"></i> Mawna Chowrasta, Sreepur, Gazipur</span>
+   <span><i class="fa-regular fa-clock"></i> Admission Information: Contact Us</span>
+  </div>
+ </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+ <div class="container nav-wrap">
+  <a class="brand" href="#home">
+   <img src="images/logo.jpg" alt="Sristy Computer Logo">
+   <span class="brand-copy">
+    <strong>Sristy Computer</strong>
+    <small>AND TRAINING CENTRE</small>
+   </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+   <i class="fa-solid fa-bars"></i>
+  </button>
+
+  <ul class="nav-menu" id="navMenu">
+   <li><a href="#home">হোম</a></li>
+   <li><a href="#courses">কোর্সসমূহ</a></li>
+   <li><a href="#about">আমাদের সম্পর্কে</a></li>
+   <li><a href="#services">সেবাসমূহ</a></li>
+   <li><a href="#management">পরিচালনা পর্ষদ</a></li>
+   <li><a href="#gallery">গ্যালারি</a></li>
+   <li><a href="#notices">নোটিশ</a></li>
+   <li><a href="#contact">যোগাযোগ</a></li>
+  </ul>
+
+  <div class="nav-actions">
+   <a class="btn btn-primary" href="#admission"><i class="fa-solid fa-user-plus"></i> ভর্তি আবেদন</a>
+  </div>
+ </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div class="hero-content reveal">
+   <div class="hero-badge"><span></span> আপনার দক্ষতা গড়ার নির্ভরযোগ্য ঠিকানা</div>
+   <h1>দক্ষতা অর্জনে প্রযুক্তির অগ্রযাত্রায় <span class="highlight">কম্পিউটার শিখুন</span></h1>
+   <p class="hero-description">
+    সময়োপযোগী কম্পিউটার শিক্ষা, হাতে-কলমে অনুশীলন এবং বাস্তব কাজের অভিজ্ঞতার মাধ্যমে নিজেকে গড়ে তুলুন আগামী দিনের জন্য।
+   </p>
+   <div class="hero-buttons">
+    <a href="#courses" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> কোর্স দেখুন</a>
+    <a href="#about" class="btn btn-outline"><i class="fa-solid fa-circle-info"></i> আমাদের সম্পর্কে</a>
+   </div>
+   <div class="hero-points">
+    <span><i class="fa-solid fa-circle-check"></i> হাতে-কলমে প্রশিক্ষণ</span>
+    <span><i class="fa-solid fa-circle-check"></i> প্রশিক্ষণ সহায়তা</span>
+    <span><i class="fa-solid fa-circle-check"></i> BTEB পরীক্ষার সুযোগ</span>
+   </div>
+  </div>
+
+  <div class="hero-visual reveal">
+   <div class="hero-image-back"></div>
+   <img class="hero-main-image" id="heroSlide" src="images/hero.jpg" alt="Sristy Computer Training Centre">
+   <div class="hero-floating one">
+    <div class="float-icon"><i class="fa-solid fa-laptop-code"></i></div>
+    <div><strong>Practical Learning</strong><small>শিখুন কাজের মাধ্যমে</small></div>
+   </div>
+   <div class="hero-floating two">
+    <div class="float-icon"><i class="fa-solid fa-award"></i></div>
+    <div><strong>Skill Development</strong><small>দক্ষতা হোক আপনার শক্তি</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- STATS -->
+<div class="container stats-strip">
+ <div class="stats-grid">
+  <div class="stat-item"><strong class="counter" data-count="73">0</strong><span>মোট শিক্ষার্থী</span></div>
+  <div class="stat-item"><strong class="counter" data-count="59">0</strong><span>কোর্স সম্পন্ন</span></div>
+  <div class="stat-item"><strong class="counter" data-count="32">0</strong><span>সার্টিফিকেট অর্জন</span></div>
+  <div class="stat-item"><strong class="counter" data-count="13">0</strong><span>BTEB পরীক্ষায় অংশগ্রহণ</span></div>
+ </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+ <div class="container intro-grid">
+  <div class="intro-photo reveal">
+   <img src="images/lab1.jpg" alt="Sristy Computer Training Lab">
+  </div>
+  <div class="intro-content reveal">
+   <span class="eyebrow"><i class="fa-solid fa-building"></i> আমাদের পরিচয়</span>
+   <h2>প্রযুক্তি শিক্ষায় আপনার <span class="text-green">দক্ষতার যাত্রা</span> শুরু হোক এখান থেকেই</h2>
+   <p>Sristy Computer & Training Centre-এ আমরা বিশ্বাস করি, প্রযুক্তিগত দক্ষতা একজন মানুষের সামনে নতুন সম্ভাবনার দরজা খুলে দিতে পারে। তাই শিক্ষার্থীদের প্রয়োজন অনুযায়ী কম্পিউটার ও আইটি বিষয়ে প্রশিক্ষণের সুযোগ তৈরি করাই আমাদের লক্ষ্য।</p>
+   <p>মৌলিক কম্পিউটার শিক্ষা থেকে শুরু করে অফিস অ্যাপ্লিকেশন, গ্রাফিক্স ডিজাইন, ডিজিটাল মার্কেটিং, হার্ডওয়্যার ও নেটওয়ার্কিংসহ বিভিন্ন বিষয়ে শেখার সুযোগ রয়েছে।</p>
+   <ul class="check-list">
+    <li><i class="fa-solid fa-circle-check"></i> হাতে-কলমে প্রশিক্ষণ</li>
+    <li><i class="fa-solid fa-circle-check"></i> আধুনিক কম্পিউটার ল্যাব</li>
+    <li><i class="fa-solid fa-circle-check"></i> বিভিন্ন মেয়াদের কোর্স</li>
+    <li><i class="fa-solid fa-circle-check"></i> BTEB পরীক্ষার সুযোগ</li>
+    <li><i class="fa-solid fa-circle-check"></i> প্রয়োজনভিত্তিক গাইডলাইন</li>
+    <li><i class="fa-solid fa-circle-check"></i> বাস্তব কাজের অনুশীলন</li>
+   </ul>
+   <a href="#contact" class="btn btn-blue">আমাদের সঙ্গে যোগাযোগ <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+ </div>
+</section>
+
+<!-- FEATURES -->
+<section class="feature-band">
+ <div class="container feature-grid">
+  <div class="feature-item reveal"><div class="feature-icon"><i class="fa-solid fa-chalkboard-user"></i></div><div><strong>প্রশিক্ষণ সহায়তা</strong><small>শেখার প্রতিটি ধাপে গাইডলাইন</small></div></div>
+  <div class="feature-item reveal"><div class="feature-icon"><i class="fa-solid fa-computer"></i></div><div><strong>কম্পিউটার ল্যাব</strong><small>অনুশীলনের জন্য ল্যাব সুবিধা</small></div></div>
+  <div class="feature-item reveal"><div class="feature-icon"><i class="fa-solid fa-book"></i></div><div><strong>কোর্সভিত্তিক শিক্ষা</strong><small>বিভিন্ন মেয়াদের প্রশিক্ষণ</small></div></div>
+  <div class="feature-item reveal"><div class="feature-icon"><i class="fa-solid fa-certificate"></i></div><div><strong>সার্টিফিকেশন</strong><small>BTEB পরীক্ষার সুযোগ</small></div></div>
+ </div>
+</section>
+
+<!-- COURSES -->
+<section class="section section-soft" id="courses">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-graduation-cap"></i> আমাদের প্রশিক্ষণ</span>
+   <h2>আপনার প্রয়োজন অনুযায়ী <span class="text-green">কোর্স বেছে নিন</span></h2>
+   <p>নিজের লক্ষ্য, সময় এবং আগ্রহ অনুযায়ী উপযুক্ত কোর্স নির্বাচন করে দক্ষতা অর্জনের পথে এগিয়ে যান।</p>
+   <div class="line"></div>
+  </div>
+
+  <div class="course-toolbar">
+   <p><i class="fa-solid fa-layer-group text-green"></i> বিভিন্ন বিষয়ে প্রশিক্ষণের সুযোগ</p>
+   <a href="#admission" class="btn btn-outline"><i class="fa-solid fa-pen-to-square"></i> ভর্তি হতে চাই</a>
+  </div>
+
+  <div class="course-grid" id="courseGrid"></div>
+
+  <div class="course-note">
+   <i class="fa-solid fa-circle-info text-green"></i>
+   কোর্সের সময়কাল ও ফি সম্পর্কে বিস্তারিত জানতে সরাসরি যোগাযোগ করুন। বিশেষ চিহ্নিত কোর্সের বিস্তারিত তথ্যও অফিস থেকে জেনে নিন।
+  </div>
+ </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section" id="why">
+ <div class="container why-grid">
+  <div class="why-image reveal">
+   <img src="images/lab2.jpg" alt="Students practicing computer skills">
+   <div class="why-image-label"><strong>Learn Today,</strong><span>Lead Tomorrow</span></div>
+  </div>
+  <div class="why-content reveal">
+   <span class="eyebrow"><i class="fa-solid fa-star"></i> কেন আমাদের বেছে নেবেন</span>
+   <h2>শুধু শেখা নয়, <span class="text-green">দক্ষ হয়ে ওঠাই</span> আমাদের লক্ষ্য</h2>
+   <p>প্রযুক্তির পরিবর্তনশীল সময়ে নিজের দক্ষতা তৈরি করতে প্রয়োজন নিয়মিত অনুশীলন, সঠিক দিকনির্দেশনা এবং শেখার আগ্রহ।</p>
+   <div class="why-list">
+    <div class="why-row"><div class="icon"><i class="fa-solid fa-laptop-file"></i></div><div><h3>প্র্যাকটিক্যাল ভিত্তিক শিক্ষা</h3><p>শুধু তাত্ত্বিক নয়, কম্পিউটারে নিজে কাজ করে শেখার প্রতি গুরুত্ব।</p></div></div>
+    <div class="why-row"><div class="icon"><i class="fa-solid fa-users"></i></div><div><h3>শিক্ষার্থী-কেন্দ্রিক প্রশিক্ষণ</h3><p>শিক্ষার্থীর শেখার অগ্রগতি ও প্রয়োজন অনুযায়ী সহযোগিতা।</p></div></div>
+    <div class="why-row"><div class="icon"><i class="fa-solid fa-list-check"></i></div><div><h3>কোর্সভিত্তিক অনুশীলন</h3><p>নির্বাচিত কোর্সের বিষয়বস্তু অনুযায়ী ধাপে ধাপে অনুশীলন।</p></div></div>
+    <div class="why-row"><div class="icon"><i class="fa-solid fa-certificate"></i></div><div><h3>পরীক্ষা ও সার্টিফিকেশন সুযোগ</h3><p>প্রযোজ্য ক্ষেত্রে BTEB পরীক্ষায় অংশগ্রহণের সুযোগ সম্পর্কে নির্দেশনা।</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- LEARNING PROCESS -->
+<section class="section section-green">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-route"></i> শেখার পথচলা</span>
+   <h2>শুরু থেকে দক্ষতা অর্জন <span class="text-green">পর্যন্ত</span></h2>
+   <p>একটি পরিকল্পিত শেখার প্রক্রিয়ার মধ্য দিয়ে আপনার কম্পিউটার দক্ষতা গড়ে তুলুন।</p>
+   <div class="line"></div>
+  </div>
+  <div class="process-grid">
+   <div class="process-card reveal"><i class="fa-solid fa-comments"></i><h3>পরামর্শ নিন</h3><p>আপনার আগ্রহ ও লক্ষ্য অনুযায়ী কোর্স সম্পর্কে বিস্তারিত জানুন।</p></div>
+   <div class="process-card reveal"><i class="fa-solid fa-clipboard-list"></i><h3>কোর্স নির্বাচন</h3><p>নিজের প্রয়োজন ও সময় অনুযায়ী উপযুক্ত প্রশিক্ষণ বেছে নিন।</p></div>
+   <div class="process-card reveal"><i class="fa-solid fa-computer"></i><h3>শেখা ও অনুশীলন</h3><p>ক্লাসের পাশাপাশি হাতে-কলমে অনুশীলনের মাধ্যমে শিখুন।</p></div>
+   <div class="process-card reveal"><i class="fa-solid fa-award"></i><h3>দক্ষতা তৈরি</h3><p>শেখা বিষয়গুলো কাজে লাগিয়ে নিজের দক্ষতা আরও উন্নত করুন।</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="section achievement">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-chart-line"></i> আমাদের অগ্রযাত্রা</span>
+   <h2>শিক্ষার্থীদের অংশগ্রহণে এগিয়ে চলা</h2>
+   <p>প্রশিক্ষণ কার্যক্রমে শিক্ষার্থীদের অংশগ্রহণ ও অর্জনের কিছু পরিসংখ্যান।</p>
+   <div class="line"></div>
+  </div>
+  <div class="achievement-grid">
+   <div class="achievement-box reveal"><i class="fa-solid fa-users"></i><strong class="counter" data-count="73">0</strong><span>মোট শিক্ষার্থী</span></div>
+   <div class="achievement-box reveal"><i class="fa-solid fa-book-open"></i><strong class="counter" data-count="59">0</strong><span>কোর্স সম্পন্ন</span></div>
+   <div class="achievement-box reveal"><i class="fa-solid fa-award"></i><strong class="counter" data-count="32">0</strong><span>সার্টিফিকেট অর্জন</span></div>
+   <div class="achievement-box reveal"><i class="fa-solid fa-file-circle-check"></i><strong class="counter" data-count="13">0</strong><span>BTEB পরীক্ষার্থী</span></div>
+   <div class="achievement-box reveal"><i class="fa-solid fa-globe"></i><strong class="counter" data-count="13">0</strong><span>মার্কেটপ্লেস কর্মী</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section-soft" id="services">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-briefcase"></i> আমাদের অন্যান্য সেবা</span>
+   <h2>প্রযুক্তি ও ডিজিটাল সেবায় <span class="text-green">এক ঠিকানায়</span></h2>
+   <p>প্রশিক্ষণের পাশাপাশি বিভিন্ন কম্পিউটার, আইটি ও অনলাইন সেবা গ্রহণের সুযোগ রয়েছে।</p>
+   <div class="line"></div>
+  </div>
+  <div class="service-grid">
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-computer"></i></div><h3>কম্পিউটার প্রশিক্ষণ</h3><p>বিভিন্ন মেয়াদে কম্পিউটার ও আইটি বিষয়ে প্রশিক্ষণ।</p></div>
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>কম্পিউটার ও ল্যাপটপ</h3><p>কম্পিউটার ও ল্যাপটপ বিক্রয় এবং সার্ভিসিং।</p></div>
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-plug"></i></div><h3>আইটি অ্যাক্সেসরিজ</h3><p>প্রয়োজনীয় কম্পিউটার ও প্রযুক্তি সামগ্রী।</p></div>
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-video"></i></div><h3>CCTV সলিউশন</h3><p>CCTV ক্যামেরা বিক্রয়, ইনস্টলেশন ও সার্ভিস।</p></div>
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-file-word"></i></div><h3>কম্পিউটার কম্পোজ</h3><p>ডকুমেন্ট কম্পোজ ও অফিস-সংক্রান্ত সহায়তা।</p></div>
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-globe"></i></div><h3>অনলাইন আবেদন</h3><p>বিভিন্ন অনলাইন আবেদন ও ডিজিটাল সেবা।</p></div>
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-map-location-dot"></i></div><h3>ভূমি সেবা</h3><p>ভূমি-সংক্রান্ত অনলাইন সেবা গ্রহণে সহায়তা।</p></div>
+   <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-plane"></i></div><h3>অন্যান্য অনলাইন সেবা</h3><p>বিদেশে উচ্চশিক্ষার আবেদন, পরামর্শ ও এয়ার টিকিট বুকিং।</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- MANAGEMENT BOARD -->
+<section class="section management-section" id="management">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-people-group"></i> Management Board</span>
+   <h2>আমাদের <span class="text-green">পরিচালনা পর্ষদ</span></h2>
+   <p>প্রতিষ্ঠানের পরিকল্পনা, পরিচালনা ও উন্নয়ন কার্যক্রমে দায়িত্ব পালন করছেন যারা।</p>
+   <div class="line"></div>
+  </div>
+
+  <div class="management-grid">
+
+   <!-- Founder -->
+   <article class="management-card reveal">
+    <div class="management-photo">
+     <img src="images/founder.jpg" alt="Ruhul Amin Sujon - Founder">
+    </div>
+    <div class="management-info">
+     <span class="role">Founder & Managing Director</span>
+     <h3>রুহুল আমিন সুজন</h3>
+     <p>লেখক, সাংবাদিক, শিক্ষানুরাগী ও সমাজকর্মী। Sristy Model School এবং Sristy Education Family-এর প্রতিষ্ঠাতা।</p>
+     <div class="management-contact">
+      <a href="tel:01721938445"><i class="fa-solid fa-phone"></i> Call</a>
+      <a href="mailto:rasojun18@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+     </div>
+    </div>
+   </article>
+
+   <!-- CEO -->
+   <article class="management-card reveal">
+    <div class="management-photo">
+     <img src="images/ceo.jpg" alt="Engr. Sami Al Hasan Simanto - CEO">
+    </div>
+    <div class="management-info">
+     <span class="role">Chief Executive Officer (CEO)</span>
+     <h3>ইঞ্জি. সামি আল হাসান সীমান্ত</h3>
+     <p>প্রতিষ্ঠানের পরিচালনা, প্রযুক্তি ও প্রশিক্ষণ কার্যক্রমের দায়িত্বে।</p>
+     <div class="management-contact">
+      <a href="tel:01608425820"><i class="fa-solid fa-phone"></i> Call</a>
+      <a href="mailto:simantomorul@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+     </div>
+    </div>
+   </article>
+
+  </div>
+
+  <!-- Trainers separate below management -->
+  <div class="trainer-area">
+   <div class="trainer-heading reveal">
+    <span class="eyebrow"><i class="fa-solid fa-chalkboard-user"></i> Training Team</span>
+    <h3>আমাদের প্রশিক্ষকবৃন্দ</h3>
+   </div>
+
+   <article class="trainer-card reveal">
+    <div class="trainer-photo">
+     <img src="images/trainer.jpeg" alt="Omor Mridha - Computer Trainer">
+    </div>
+    <div class="trainer-info">
+     <span class="role">Computer Trainer</span>
+     <h4>ওমর মৃধা</h4>
+     <p>কম্পিউটার প্রশিক্ষণ কার্যক্রমে দায়িত্ব পালন করছেন।</p>
+     <div class="trainer-contact">
+      <a href="tel:01996596691"><i class="fa-solid fa-phone"></i> 01996-596691</a>
+      <a href="mailto:mridhaomor3@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+     </div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section-soft" id="gallery">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-images"></i> আমাদের কার্যক্রম</span>
+   <h2>প্রশিক্ষণ ও কার্যক্রমের <span class="text-green">কিছু মুহূর্ত</span></h2>
+   <p>প্রতিষ্ঠানের প্রশিক্ষণ পরিবেশ ও কার্যক্রমের কিছু ছবি।</p>
+   <div class="line"></div>
+  </div>
+
+  <div class="gallery-grid">
+   <div class="gallery-item reveal"><img src="images/lab3.jpg" alt="Training activity" loading="lazy"><span>প্রশিক্ষণ কার্যক্রম</span></div>
+   <div class="gallery-item reveal"><img src="images/lab4.jpg" alt="Computer lab" loading="lazy"><span>কম্পিউটার ল্যাব</span></div>
+   <div class="gallery-item reveal"><img src="images/lab5.jpg" alt="Student practice" loading="lazy"><span>শিক্ষার্থীদের অনুশীলন</span></div>
+   <div class="gallery-item reveal"><img src="images/lab6.jpg" alt="Learning environment" loading="lazy"><span>শেখার পরিবেশ</span></div>
+   <div class="gallery-item reveal"><img src="images/lab7.jpg" alt="Centre activities" loading="lazy"><span>আমাদের কার্যক্রম</span></div>
+  </div>
+
+  <div class="video-panel reveal">
+   <div>
+    <span class="eyebrow"><i class="fa-solid fa-circle-play"></i> ভিডিও</span>
+    <h3>দেখুন আমাদের প্রশিক্ষণ কার্যক্রম</h3>
+    <p>প্রতিষ্ঠানের পরিবেশ ও কার্যক্রম সম্পর্কে ভিডিওর মাধ্যমে ধারণা নিন।</p>
+    <a href="#contact" class="btn btn-primary">যোগাযোগ করুন <i class="fa-solid fa-arrow-right"></i></a>
+   </div>
+   <video controls preload="metadata" poster="images/banner.jpg">
+    <source src="images/video.mp4" type="video/mp4">
+    আপনার ব্রাউজার ভিডিওটি চালাতে পারছে না।
+   </video>
+  </div>
+ </div>
+</section>
+
+<!-- NOTICES -->
+<section class="section" id="notices">
+ <div class="container notice-layout">
+  <div class="notice-intro reveal">
+   <i class="fa-solid fa-bullhorn"></i>
+   <h3>নোটিশ ও গুরুত্বপূর্ণ তথ্য</h3>
+   <p>ভর্তি, পরীক্ষা, ক্লাস এবং অন্যান্য গুরুত্বপূর্ণ তথ্য জানতে আমাদের সঙ্গে যোগাযোগ রাখুন।</p>
+   <a href="#contact" class="btn btn-primary" style="margin-top:22px;align-self:flex-start">যোগাযোগ করুন</a>
+  </div>
+
+  <div class="notice-list">
+   <article class="notice-item reveal">
+    <div class="notice-date">ভর্তি<br>চলছে</div>
+    <div><h4>নতুন ব্যাচে ভর্তি কার্যক্রম</h4><p>কোর্স ও ভর্তি-সংক্রান্ত বিস্তারিত তথ্য জানতে প্রতিষ্ঠানে যোগাযোগ করুন।</p></div>
+   </article>
+   <article class="notice-item reveal">
+    <div class="notice-date">পরীক্ষা<br>তথ্য</div>
+    <div><h4>পরীক্ষা ও সার্টিফিকেশন</h4><p>প্রযোজ্য কোর্সের BTEB পরীক্ষা ও সার্টিফিকেশন বিষয়ে অফিস থেকে তথ্য নিন।</p></div>
+   </article>
+   <article class="notice-item reveal">
+    <div class="notice-date">ফলাফল<br>দেখুন</div>
+    <div><h4>শিক্ষার্থীদের পরীক্ষার ফলাফল</h4><p>অনলাইনে প্রকাশিত ফলাফল দেখতে Result Portal ব্যবহার করুন।</p><a href="https://samialhasansimanto.github.io/SCTC_STUDENT_RESULT/" target="_blank" rel="noopener" class="text-green">ফলাফল দেখুন <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- RESULT PORTAL -->
+<section class="section section-green">
+ <div class="container">
+  <div class="cta-box reveal">
+   <div>
+    <span class="eyebrow"><i class="fa-solid fa-square-poll-vertical"></i> Student Result Portal</span>
+    <h2>আপনার পরীক্ষার ফলাফল <span class="text-green">অনলাইনে দেখুন</span></h2>
+    <p>শিক্ষার্থীদের জন্য অনলাইন ফলাফল পোর্টালে প্রবেশ করুন।</p>
+   </div>
+   <a class="btn btn-primary" href="https://samialhasansimanto.github.io/SCTC_STUDENT_RESULT/" target="_blank" rel="noopener">ফলাফল দেখুন <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-soft" id="faq">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-circle-question"></i> সাধারণ জিজ্ঞাসা</span>
+   <h2>আপনার মনে থাকা <span class="text-green">কিছু প্রশ্ন</span></h2>
+   <p>কোর্স, ভর্তি ও প্রশিক্ষণ সম্পর্কে সাধারণ কিছু তথ্য।</p>
+   <div class="line"></div>
+  </div>
+
+  <div class="faq-wrap">
+   <div class="faq-item">
+    <button class="faq-question">কোন কোন বিষয়ে প্রশিক্ষণ দেওয়া হয়? <i class="fa-solid fa-plus"></i></button>
+    <div class="faq-answer">কম্পিউটার অপারেটিং, অফিস অ্যাপ্লিকেশন, গ্রাফিক্স ডিজাইন, ডিজিটাল মার্কেটিং, ডাটা এন্ট্রি, ভিডিও এডিটিং, হার্ডওয়্যার ও নেটওয়ার্কিং এবং CCTV ইনস্টলেশনসহ বিভিন্ন বিষয়ে কোর্স রয়েছে।</div>
+   </div>
+   <div class="faq-item">
+    <button class="faq-question">কোর্সের মেয়াদ ও ফি কত? <i class="fa-solid fa-plus"></i></button>
+    <div class="faq-answer">কোর্সভেদে মেয়াদ ও ফি আলাদা। ওয়েবসাইটের কোর্স তালিকা দেখুন অথবা বিস্তারিত জানতে সরাসরি যোগাযোগ করুন।</div>
+   </div>
+   <div class="faq-item">
+    <button class="faq-question">BTEB পরীক্ষায় অংশগ্রহণের সুযোগ আছে কি? <i class="fa-solid fa-plus"></i></button>
+    <div class="faq-answer">প্রযোজ্য কোর্সের ক্ষেত্রে BTEB পরীক্ষায় অংশগ্রহণের সুযোগ সম্পর্কে প্রতিষ্ঠানে যোগাযোগ করে বিস্তারিত জেনে নিন।</div>
+   </div>
+   <div class="faq-item">
+    <button class="faq-question">কীভাবে ভর্তি হতে পারব? <i class="fa-solid fa-plus"></i></button>
+    <div class="faq-answer">ওয়েবসাইটের ভর্তি আবেদন বাটনে ক্লিক করে আবেদন ফর্ম পূরণ করতে পারেন। প্রয়োজনে সরাসরি প্রতিষ্ঠানে এসে বা ফোনে যোগাযোগ করুন।</div>
+   </div>
+   <div class="faq-item">
+    <button class="faq-question">প্রতিষ্ঠানটি কোথায় অবস্থিত? <i class="fa-solid fa-plus"></i></button>
+    <div class="faq-answer">Hazi Malek Master Complex (2nd Floor), Mawna Chowrasta, Sreepur, Gazipur 1740।</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ADMISSION CTA -->
+<section class="cta-section" id="admission">
+ <div class="container">
+  <div class="cta-box reveal">
+   <div>
+    <span class="eyebrow"><i class="fa-solid fa-user-plus"></i> Admission Open</span>
+    <h2>নিজেকে দক্ষ করে তুলুন, <span class="text-green">প্রস্তুত হোন আগামীর জন্য</span></h2>
+    <p>আপনার পছন্দের কোর্স সম্পর্কে জানুন এবং ভর্তি আবেদন করুন।</p>
+   </div>
+   <button class="btn btn-primary" id="openAdmission"><i class="fa-solid fa-file-pen"></i> ভর্তি আবেদন করুন</button>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow"><i class="fa-solid fa-location-dot"></i> যোগাযোগ</span>
+   <h2>আপনার পাশে <span class="text-green">Sristy Computer</span></h2>
+   <p>কোর্স, ভর্তি ও অন্যান্য সেবা সম্পর্কে জানতে আমাদের সঙ্গে যোগাযোগ করুন।</p>
+   <div class="line"></div>
+  </div>
+
+  <div class="contact-grid">
+   <div class="contact-info reveal">
+    <h3>যোগাযোগের তথ্য</h3>
+    <div class="contact-row">
+     <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+     <div><strong>ঠিকানা</strong><span>Hazi Malek Master Complex (2nd Floor), Mawna Chowrasta, Sreepur, Gazipur 1740</span></div>
+    </div>
+    <div class="contact-row">
+     <div class="icon"><i class="fa-solid fa-phone"></i></div>
+     <div><strong>মোবাইল</strong><a href="tel:01305225525">01305-225525</a><br><a href="tel:01721938445">01721-938445</a></div>
+    </div>
+    <div class="contact-row">
+     <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+     <div><strong>ইমেইল</strong><a href="mailto:sristycomputer.tc@gmail.com">sristycomputer.tc@gmail.com</a></div>
+    </div>
+    <div class="contact-row">
+     <div class="icon"><i class="fa-solid fa-map"></i></div>
+     <div><strong>Google Maps</strong><a href="https://maps.app.goo.gl/yfRCzTfkFVX3KhzB7" target="_blank" rel="noopener">ম্যাপে লোকেশন দেখুন</a></div>
+    </div>
+    <a href="https://wa.me/8801305225525" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;margin-top:8px"><i class="fa-brands fa-whatsapp"></i> WhatsApp করুন</a>
+   </div>
+
+   <div class="map-frame reveal">
+    <iframe src="https://maps.google.com/maps?q=24.2204898,90.4112594&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Sristy Computer Location"></iframe>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <div class="footer-brand">
+     <img src="images/logo.jpg" alt="Sristy Computer Logo">
+     <strong>Sristy Computer<br>& Training Centre</strong>
+    </div>
+    <p>প্রযুক্তিগত দক্ষতা অর্জনের মাধ্যমে নিজের ভবিষ্যৎ গড়ে তুলুন। আমাদের লক্ষ্য শিক্ষার্থীদের প্রয়োজন অনুযায়ী কম্পিউটার ও আইটি প্রশিক্ষণের সুযোগ তৈরি করা।</p>
+    <div class="footer-social">
+     <a href="https://wa.me/8801305225525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+     <a href="mailto:sristycomputer.tc@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+     <a href="tel:01305225525" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+   </div>
+
+   <div>
+    <h4>গুরুত্বপূর্ণ লিংক</h4>
+    <ul class="footer-links">
+     <li><a href="#home">হোম</a></li>
+     <li><a href="#about">আমাদের সম্পর্কে</a></li>
+     <li><a href="#courses">কোর্সসমূহ</a></li>
+     <li><a href="#management">পরিচালনা পর্ষদ</a></li>
+     <li><a href="#contact">যোগাযোগ</a></li>
+    </ul>
+   </div>
+
+   <div>
+    <h4>শিক্ষার্থী সেবা</h4>
+    <ul class="footer-links">
+     <li><a href="#admission">ভর্তি আবেদন</a></li>
+     <li><a href="https://samialhasansimanto.github.io/SCTC_STUDENT_RESULT/" target="_blank" rel="noopener">পরীক্ষার ফলাফল</a></li>
+     <li><a href="#notices">নোটিশ</a></li>
+     <li><a href="#faq">সাধারণ জিজ্ঞাসা</a></li>
+     <li><a href="#gallery">ফটো গ্যালারি</a></li>
+    </ul>
+   </div>
+
+   <div>
+    <h4>যোগাযোগ</h4>
+    <ul class="footer-links">
+     <li><a href="tel:01305225525"><i class="fa-solid fa-phone"></i> 01305-225525</a></li>
+     <li><a href="tel:01721938445"><i class="fa-solid fa-phone"></i> 01721-938445</a></li>
+     <li><a href="mailto:sristycomputer.tc@gmail.com"><i class="fa-solid fa-envelope"></i> ইমেইল করুন</a></li>
+     <li><a href="https://maps.app.goo.gl/yfRCzTfkFVX3KhzB7" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Mawna, Gazipur</a></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="footer-bottom">
+   <span>© <span id="year"></span> Sristy Computer & Training Centre. All Rights Reserved.</span>
+   <span>Learn Today, Lead Tomorrow.</span>
+  </div>
+ </div>
+</footer>
+
+<!-- ADMISSION MODAL -->
+<div class="modal" id="admissionModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-box">
+  <div class="modal-head">
+   <h3 id="modalTitle"><i class="fa-solid fa-file-pen text-green"></i> ভর্তি আবেদন ফর্ম</h3>
+   <button class="modal-close" id="closeAdmission" aria-label="Close form"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <iframe id="admissionFrame" title="Admission Application Form" loading="lazy"></iframe>
+  <div class="modal-note">ফর্মটি পূরণ করে Google Form-এর Submit বাটনে ক্লিক করুন।</div>
+ </div>
+</div>
+
+<!-- FLOATING CONTACT -->
+<div class="floating-contact">
+ <a class="whatsapp" href="https://wa.me/8801305225525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+ <a class="call" href="tel:01305225525" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+</div>
+<button class="back-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script>
+// COURSE DATA: প্রতিটি ছবির নাম images ফোল্ডার থেকে নেওয়া হয়েছে
+const courses=[
+ {
+  name:"কম্পিউটার অপারেটিং (সপ্তাহে ৩ দিন)",
+  duration:"৬ মাস",price:"৳১২,৫০০",
+  image:"images/computer_operating_6_month.webp",
+  icon:"fa-computer"
+ },
+ {
+  name:"কম্পিউটার অপারেটিং",
+  duration:"৩ মাস",price:"৳৬,৫০০",
+  image:"images/computer_operating.jpg",
+  icon:"fa-laptop"
+ },
+ {
+  name:"অফিস অ্যাপ্লিকেশন (সপ্তাহে ৩ দিন)",
+  duration:"৬ মাস",price:"৳৮,৫০০",
+  image:"images/coa_6_month.jpg",
+  icon:"fa-file-word"
+ },
+ {
+  name:"অফিস অ্যাপ্লিকেশন",
+  duration:"৩ মাস",price:"৳৪,৫০০",
+  image:"images/coa_3_month.jpg",
+  icon:"fa-file-lines"
+ },
+ {
+  name:"গ্রাফিক্স ডিজাইন ও ফ্রিল্যান্সিং",
+  duration:"৪ মাস",price:"৳২০,৮০০",
+  image:"images/graphic.webp",
+  icon:"fa-pen-nib"
+ },
+ {
+  name:"ডিজিটাল মার্কেটিং ও ফ্রিল্যান্সিং",
+  duration:"৪ মাস",price:"৳১৪,৫০০",
+  image:"images/DIGITAL_MARKETING.webp",
+  icon:"fa-bullhorn"
+ },
+ {
+  name:"ডাটা এন্ট্রি ও ফ্রিল্যান্সিং",
+  duration:"৩ মাস",price:"৳১২,০০০",
+  image:"images/data_entry.webp",
+  icon:"fa-keyboard"
+ },
+ {
+  name:"ভিডিও এডিটিং বেসিক",
+  duration:"১ মাস",price:"৳১,৫০০",
+  image:"images/video_editing.webp",
+  icon:"fa-video"
+ },
+ {
+  name:"হার্ডওয়্যার ও নেটওয়ার্কিং",
+  duration:"২ মাস",price:"৳৬,০০০",
+  image:"images/hard&net.jpg",
+  icon:"fa-network-wired"
+ },
+ {
+  name:"সিসিটিভি ক্যামেরা ইনস্টলেশন ও সেটআপ",
+  duration:"১ মাস",price:"৳৩,৫০০",
+  image:"images/cctv.jpg",
+  icon:"fa-video-camera"
+ },
+ {
+  name:"প্রফেশনাল মিউজিক প্রোডাকশন ও সাউন্ড ইঞ্জিনিয়ারিং (GEO OCTAVE এর সাথে)",
+  duration:"৩ মাস",price:"যোগাযোগ করুন",
+  image:"images/Musicp.webp",
+  icon:"fa-music"
+ }
+];
+
+// Render course cards
+const courseGrid=document.getElementById("courseGrid");
+
+courses.forEach(course=>{
+ const card=document.createElement("article");
+ card.className="course-card reveal";
+
+ const imageWrap=document.createElement("div");
+ imageWrap.className="course-image";
+
+ const fallback=document.createElement("div");
+ fallback.className="course-fallback";
+ fallback.innerHTML=`<i class="fa-solid ${course.icon}"></i>`;
+
+ const image=document.createElement("img");
+ image.src=course.image;
+ image.alt=course.name;
+ image.loading="lazy";
+ image.onerror=()=>image.remove();
+
+ const tag=document.createElement("span");
+ tag.className="course-tag";
+ tag.textContent="Professional Training";
+
+ imageWrap.append(fallback,image,tag);
+
+ const body=document.createElement("div");
+ body.className="course-body";
+
+ const title=document.createElement("h3");
+ title.textContent=course.name;
+
+ const meta=document.createElement("div");
+ meta.className="course-meta";
+ meta.innerHTML=`
+  <span><i class="fa-regular fa-clock"></i> ${course.duration}</span>
+  <span><i class="fa-solid fa-book-open"></i> Training</span>
+ `;
+
+ const bottom=document.createElement("div");
+ bottom.className="course-bottom";
+
+ const price=document.createElement("strong");
+ price.className="course-price";
+ price.textContent=course.price;
+
+ const button=document.createElement("button");
+ button.type="button";
+ button.innerHTML='ভর্তি তথ্য <i class="fa-solid fa-arrow-right"></i>';
+ button.addEventListener("click",openAdmission);
+
+ bottom.append(price,button);
+ body.append(title,meta,bottom);
+ card.append(imageWrap,body);
+ courseGrid.appendChild(card);
+});
+
+// Mobile navigation
+const menuToggle=document.getElementById("menuToggle");
+const navMenu=document.getElementById("navMenu");
+
+menuToggle.addEventListener("click",()=>{
+ const isOpen=navMenu.classList.toggle("open");
+ menuToggle.setAttribute("aria-expanded",String(isOpen));
+ menuToggle.innerHTML=isOpen
+  ?'<i class="fa-solid fa-xmark"></i>'
+  :'<i class="fa-solid fa-bars"></i>';
+});
+
+navMenu.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  navMenu.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded","false");
+  menuToggle.innerHTML='<i class="fa-solid fa-bars"></i>';
+ });
+});
+
+// Admission form
+const admissionModal=document.getElementById("admissionModal");
+const admissionFrame=document.getElementById("admissionFrame");
+
+function openAdmission(){
+ if(!admissionFrame.src) admissionFrame.src=FORM;
+ admissionModal.classList.add("show");
+ document.body.style.overflow="hidden";
+}
+
+function closeAdmission(){
+ admissionModal.classList.remove("show");
+ document.body.style.overflow="";
+}
+
+document.getElementById("openAdmission").addEventListener("click",openAdmission);
+document.getElementById("closeAdmission").addEventListener("click",closeAdmission);
+
+admissionModal.addEventListener("click",event=>{
+ if(event.target===admissionModal) closeAdmission();
+});
+
+document.addEventListener("keydown",event=>{
+ if(event.key==="Escape") closeAdmission();
+});
+
+// FAQ accordion
+document.querySelectorAll(".faq-question").forEach(button=>{
+ button.addEventListener("click",()=>{
+  const item=button.closest(".faq-item");
+  const wasOpen=item.classList.contains("open");
+
+  document.querySelectorAll(".faq-item").forEach(faq=>faq.classList.remove("open"));
+  if(!wasOpen) item.classList.add("open");
+ });
+});
+
+// Hero slideshow
+const heroImages=[
+ "images/hero.jpg",
+ "images/lab1.jpg",
+ "images/lab2.jpg",
+ "images/lab4.jpg"
+];
+
+let heroIndex=0;
+const heroSlide=document.getElementById("heroSlide");
+
+setInterval(()=>{
+ heroIndex=(heroIndex+1)%heroImages.length;
+ heroSlide.style.opacity="0.3";
+
+ setTimeout(()=>{
+  heroSlide.src=heroImages[heroIndex];
+  heroSlide.onload=()=>heroSlide.style.opacity="1";
+ },250);
+},5000);
+
+// Reveal animations
+const revealObserver=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   revealObserver.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+
+function observeReveal(){
+ document.querySelectorAll(".reveal:not(.visible)").forEach(element=>{
+  revealObserver.observe(element);
+ });
+}
+
+observeReveal();
+
+// Animated counters
+const counterObserver=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(!entry.isIntersecting)return;
+
+  const counter=entry.target;
+  const target=Number(counter.dataset.count||0);
+  const duration=1400;
+  const startTime=performance.now();
+
+  function updateCounter(now){
+   const progress=Math.min((now-startTime)/duration,1);
+   const eased=1-Math.pow(1-progress,3);
+   counter.textContent=Math.round(target*eased);
+
+   if(progress<1)requestAnimationFrame(updateCounter);
+   else counter.textContent=target;
+  }
+
+  requestAnimationFrame(updateCounter);
+  counterObserver.unobserve(counter);
+ });
+},{threshold:.5});
+
+document.querySelectorAll(".counter").forEach(counter=>{
+ counterObserver.observe(counter);
+});
+
+// Back to top
+const backTop=document.getElementById("backTop");
+
+window.addEventListener("scroll",()=>{
+ backTop.classList.toggle("show",window.scrollY>500);
+});
+
+backTop.addEventListener("click",()=>{
+ window.scrollTo({top:0,behavior:"smooth"});
+});
+
+// Footer year
+document.getElementById("year").textContent=new Date().getFullYear();
+
+// Optional Facebook link
+if(FACEBOOK){
+ document.querySelectorAll(".footer-social").forEach(social=>{
+  const link=document.createElement("a");
+  link.href=FACEBOOK;
+  link.target="_blank";
+  link.rel="noopener";
+  link.setAttribute("aria-label","Facebook");
+  link.innerHTML='<i class="fa-brands fa-facebook-f"></i>';
+  social.prepend(link);
+ });
+}
+
+// Optional Google Sheet integration
+if(SHEET){
+ fetch(SHEET)
+  .then(response=>{
+   if(!response.ok)throw new Error("Could not load sheet");
+   return response.text();
+  })
+  .then(csv=>{
+   const rows=csv.trim().split(/\r?\n/).map(row=>
+    row.split(",").map(cell=>cell.replace(/^"|"$/g,"").trim())
+   );
+
+   const values=rows.slice(1);
+   const total=values.length;
+   const completed=values.filter(row=>row[1]==="Completed").length;
+
+   const totalElement=document.querySelector('[data-live-stat="total"]');
+   const completedElement=document.querySelector('[data-live-stat="completed"]');
+
+   if(totalElement)totalElement.textContent=total;
+   if(completedElement)completedElement.textContent=completed;
+  })
+  .catch(error=>console.warn("Live sheet data unavailable:",error));
+}
+</script>
+
+</body>
+</html>
